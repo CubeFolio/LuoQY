@@ -1,0 +1,15 @@
+{
+  "slug": "LuoQY",
+  "name": "罗启原",
+  "englishName": "LuoQY",
+  "wcaId": "2025LUOQ02",
+  "ccsId": null,
+  "ccaId": null,
+  "oneId": "7898",
+  "knownCcsCompetitionIds": [
+    "8710100000000000306",
+    "8710100000000000216"
+  ],
+  "curatedFile": null,
+  "output": "./public/results.json"
+}
